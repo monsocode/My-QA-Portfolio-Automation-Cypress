@@ -1,0 +1,17 @@
+{
+  "name": "automation-practice",
+  "version": "1.0.0",
+  "description": "automation practice using cypress",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm install cypress -save--dev"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "e2e",
+    "qa"
+  ],
+  "author": "Monsocode",
+  "license": "ISC"
+}
